@@ -1,0 +1,5 @@
+.env
+weather_agent_state.json
+weather_preview.html
+__pycache__/
+*.pyc
